@@ -12,13 +12,13 @@
 <!-- Quick Navigation & Contact Pills -->
 <p align="center">
   <a href="https://github.com/myrice12?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-5-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repos-5-0D9488?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
   </a>
   <a href="https://github.com/myrice12/Repo2Resume-skill">
-    <img src="https://img.shields.io/badge/Featured-Repo2Resume--skill-1E293B?style=for-the-badge&logo=sparkles&logoColor=2DD4BF" alt="Featured Skill" />
+    <img src="https://img.shields.io/badge/Repo2Resume-★_14-1E293B?style=flat-square&logo=sparkles&logoColor=2DD4BF" alt="Featured Skill" />
   </a>
   <a href="mailto:zchenxiao1212@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-0284C7?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -32,50 +32,37 @@
 
 ## Featured Projects
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/myrice12/Repo2Resume-skill">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/card-repo2resume-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/card-repo2resume-light.svg" />
-            <img alt="Repo2Resume-skill" src="./assets/card-repo2resume-dark.svg" width="100%" />
-          </picture>
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/myrice12/resume-scorer-skill">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/card-resume-scorer-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/card-resume-scorer-light.svg" />
-            <img alt="resume-scorer-skill" src="./assets/card-resume-scorer-dark.svg" width="100%" />
-          </picture>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/myrice12/PaperReader-skill">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/card-paperreader-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/card-paperreader-light.svg" />
-            <img alt="PaperReader-skill" src="./assets/card-paperreader-dark.svg" width="100%" />
-          </picture>
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/myrice12/math-agents">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/card-math-agents-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/card-math-agents-light.svg" />
-            <img alt="math-agents" src="./assets/card-math-agents-dark.svg" width="100%" />
-          </picture>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/myrice12/Repo2Resume-skill">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-repo2resume-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-repo2resume-light.svg" />
+      <img alt="Repo2Resume-skill" src="./assets/card-repo2resume-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/myrice12/resume-scorer-skill">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-resume-scorer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-resume-scorer-light.svg" />
+      <img alt="resume-scorer-skill" src="./assets/card-resume-scorer-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://github.com/myrice12/PaperReader-skill">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-paperreader-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-paperreader-light.svg" />
+      <img alt="PaperReader-skill" src="./assets/card-paperreader-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/myrice12/math-agents">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-math-agents-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-math-agents-light.svg" />
+      <img alt="math-agents" src="./assets/card-math-agents-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
 <details>
 <summary><b>⚡ 展开查看：Agent Skill 协同工作流 &amp; 快速安装命令</b></summary>
@@ -140,15 +127,10 @@ git clone https://github.com/myrice12/PaperReader-skill.git
 
 ## GitHub Analytics
 
-<div align="center">
-  <picture>
-    <img height="172" src="./profile/stats.svg" alt="myrice12 GitHub Stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <img height="172" src="./profile/top-langs.svg" alt="myrice12 Top Languages" />
-  </picture>
-</div>
+<p align="center">
+  <img width="56%" src="./profile/stats.svg" alt="myrice12 GitHub Stats" />
+  <img width="41%" src="./profile/top-langs.svg" alt="myrice12 Top Languages" />
+</p>
 
 <br />
 
