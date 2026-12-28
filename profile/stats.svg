@@ -14,7 +14,7 @@
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #2dd4bf;
-            
+            animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
             /* Selector detects Firefox */
@@ -29,8 +29,8 @@
       .stat { font-size:12px; }
     }
     .stagger {
-      opacity: 1;
-      
+      opacity: 0;
+      animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
       font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #cbd5e1;
@@ -92,14 +92,14 @@
       }
       @keyframes fadeInAnimation {
         from {
-          opacity: 1;
+          opacity: 0;
         }
         to {
           opacity: 1;
         }
       }
     
-          
+          * { animation-duration: 0s !important; animation-delay: 0s !important; }
         </style>
 
         
