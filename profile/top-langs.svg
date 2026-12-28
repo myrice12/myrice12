@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #2dd4bf;
+            fill: #3fb950;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -38,7 +38,7 @@
       }
     }
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #cbd5e1;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e6edf3;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -47,7 +47,7 @@
     .bold { font-weight: 700 }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #cbd5e1;
+      fill: #e6edf3;
     }
     .stagger {
       opacity: 0;
@@ -97,11 +97,11 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="14"
+          rx="0"
           height="99%"
-          stroke="#243044"
+          stroke="#30363d"
           width="299"
-          fill="#0f1520"
+          fill="#11161f"
           stroke-opacity="1"
         />
 
