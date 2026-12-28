@@ -1,20 +1,18 @@
-<svg width="412" height="158" viewBox="0 0 412 158" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Repo2Resume-skill">
-  <path d="M 8 4 H 408 V 8 H 412 V 154 H 408 V 158 H 8 V 154 H 4 V 8 H 8 Z" fill="#010409" shape-rendering="crispEdges"/>
-  <path d="M 4 0 H 404 V 4 H 408 V 150 H 404 V 154 H 4 V 150 H 0 V 4 H 4 Z" fill="#11161F" shape-rendering="crispEdges"/>
+<svg width="412" height="114" viewBox="0 0 412 114" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Repo2Resume-skill">
+  <path d="M 8 4 H 408 V 8 H 412 V 110 H 408 V 114 H 8 V 110 H 4 V 8 H 8 Z" fill="#010409" shape-rendering="crispEdges"/>
+  <path d="M 4 0 H 404 V 4 H 408 V 106 H 404 V 110 H 4 V 106 H 0 V 4 H 4 Z" fill="#11161F" shape-rendering="crispEdges"/>
   <rect x="4" y="0" width="400" height="2" fill="#30363D" shape-rendering="crispEdges"/>
-  <rect x="4" y="152" width="400" height="2" fill="#30363D" shape-rendering="crispEdges"/>
-  <rect x="0" y="4" width="2" height="146" fill="#30363D" shape-rendering="crispEdges"/>
-  <rect x="406" y="4" width="2" height="146" fill="#30363D" shape-rendering="crispEdges"/>
+  <rect x="4" y="108" width="400" height="2" fill="#30363D" shape-rendering="crispEdges"/>
+  <rect x="0" y="4" width="2" height="102" fill="#30363D" shape-rendering="crispEdges"/>
+  <rect x="406" y="4" width="2" height="102" fill="#30363D" shape-rendering="crispEdges"/>
   <rect x="2" y="2" width="2" height="2" fill="#30363D" shape-rendering="crispEdges"/>
   <rect x="404" y="2" width="2" height="2" fill="#30363D" shape-rendering="crispEdges"/>
-  <rect x="2" y="150" width="2" height="2" fill="#30363D" shape-rendering="crispEdges"/>
-  <rect x="404" y="150" width="2" height="2" fill="#30363D" shape-rendering="crispEdges"/>
+  <rect x="2" y="106" width="2" height="2" fill="#30363D" shape-rendering="crispEdges"/>
+  <rect x="404" y="106" width="2" height="2" fill="#30363D" shape-rendering="crispEdges"/>
 
-  <!-- Top Bar -->
   <rect x="2" y="2" width="404" height="30" fill="#161B22" shape-rendering="crispEdges"/>
   <rect x="2" y="32" width="404" height="2" fill="#30363D" shape-rendering="crispEdges"/>
 
-  <!-- Left Pixel Accent Square + Icon + Repo Name -->
   <g><rect x="14" y="7" width="2" height="2" fill="#3FB950" shape-rendering="crispEdges"/>
     <rect x="16" y="7" width="2" height="2" fill="#3FB950" shape-rendering="crispEdges"/>
     <rect x="18" y="7" width="2" height="2" fill="#3FB950" shape-rendering="crispEdges"/>
@@ -44,21 +42,13 @@
     <rect x="24" y="19" width="2" height="2" fill="#3FB950" shape-rendering="crispEdges"/></g>
   <text x="36" y="21" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="13" font-weight="700" fill="#E6EDF3">Repo2Resume-skill</text>
 
-  <!-- Right Pixel Badge -->
   <g transform="translate(354, 8)">
     <g transform="translate(0, 0)"><rect x="0" y="0" width="42" height="18" fill="#0B0F15" stroke="#3FB950" stroke-width="1" shape-rendering="crispEdges"/><text x="21" y="12.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="10" font-weight="600" fill="#3FB950">★ 14</text></g>
   </g>
 
-  <!-- Code Comment + Minimal Summary -->
-  <text x="16" y="60" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="11.5" fill="#3FB950">// codebase -&gt; resume (file:line)</text>
-  <text x="16" y="84" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#9CA3AF">分析代码架构与 Git 元信息，提炼可追溯源码证据的简历亮点。</text>
+  <text x="16" y="60" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#9CA3AF">代码仓库 → 可追溯 file:line 的简历项目亮点</text>
 
-  <!-- Bottom Hairline -->
-  <rect x="16" y="108" width="376" height="1" fill="#21262D" shape-rendering="crispEdges"/>
-
-  <!-- Footer Tags + Pixel Arrow -->
-  <g transform="translate(0, 120)">
-    <rect x="16" y="6" width="8" height="8" fill="#3FB950" shape-rendering="crispEdges"/><text x="30" y="14" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="11" font-weight="600" fill="#9CA3AF">Shell</text><g transform="translate(78, 0)"><rect x="0" y="0" width="44" height="20" fill="#161B22" stroke="#30363D" stroke-width="1" shape-rendering="crispEdges"/><text x="22" y="13.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="10" font-weight="600" fill="#6E7681">Skill</text></g><g transform="translate(128, 0)"><rect x="0" y="0" width="32" height="20" fill="#161B22" stroke="#30363D" stroke-width="1" shape-rendering="crispEdges"/><text x="16" y="13.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="10" font-weight="600" fill="#6E7681">MIT</text></g>
-    <text x="392" y="14" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="12" font-weight="700" fill="#6E7681">-&gt;</text>
-  </g>
+  <rect x="16" y="84" width="8" height="8" fill="#3FB950" shape-rendering="crispEdges"/>
+  <text x="30" y="92" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="11" font-weight="600" fill="#6E7681">Shell · MIT</text>
+  <text x="392" y="92" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', monospace" font-size="12" font-weight="700" fill="#6E7681">-&gt;</text>
 </svg>
