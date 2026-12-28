@@ -2,9 +2,9 @@
 
 <!-- Hero Banner (Auto Dark / Light Mode) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="我的白米饭 (@myrice12) - AI Agent & Developer Tools" src="./assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="我的白米饭 (@myrice12) - AI Agent & Developer Tools" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -128,8 +128,8 @@ git clone https://github.com/myrice12/PaperReader-skill.git
 ## GitHub Analytics
 
 <p align="center">
-  <img width="56%" src="./profile/stats.svg" alt="myrice12 GitHub Stats" />
-  <img width="41%" src="./profile/top-langs.svg" alt="myrice12 Top Languages" />
+  <img width="55%" src="./profile/stats.svg" alt="myrice12 GitHub Stats" />
+  <img width="42%" src="./profile/top-langs.svg" alt="myrice12 Top Languages" />
 </p>
 
 <br />

@@ -39,16 +39,9 @@
       0% { stroke-dashoffset: 48; }
       100% { stroke-dashoffset: 0; }
     }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
     .cursor { animation: blink 1.1s steps(1, end) infinite; }
     .orbit { animation: floatOrbit 5.5s ease-in-out infinite; }
     .flow { stroke-dasharray: 6 6; animation: dashFlow 2.2s linear infinite; }
-    .fade-1 { animation: fadeIn 0.55s ease-out both; }
-    .fade-2 { animation: fadeIn 0.55s ease-out 0.1s both; }
-    .fade-3 { animation: fadeIn 0.55s ease-out 0.2s both; }
   </style>
 
   <g clip-path="url(#clip-hero-light)">
